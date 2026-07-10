@@ -1,0 +1,39 @@
+{
+  "name": "peel-cli",
+  "version": "0.1.0",
+  "description": "Recursively decode developer strings: JWTs, base64, gzip, percent-encoding, query strings, URLs, UUIDs, timestamps, hex.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/johnathanmoore9066/repo.git"
+  },
+  "bin": {
+    "peel": "bin/peel.js"
+  },
+  "main": "src/peel.js",
+  "exports": {
+    ".": "./src/peel.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "cli",
+    "decode",
+    "base64",
+    "jwt",
+    "timestamp",
+    "uuid",
+    "url",
+    "hex",
+    "gzip"
+  ]
+}
